@@ -1,0 +1,12 @@
+py -3.14 -m venv .venv
+
+.venv\Scripts\Activate.ps1
+
+pip install -r requirements.txt
+
+pyinstaller --onefile --windowed --name FolderBuilder main.py
+
+onefile => gera um unico exe
+windowed => não abre terminal junto da interface tkinter
+-- name FolderBuilder => Nome do executável
+main.py => Ponto de entrada da aplicação
